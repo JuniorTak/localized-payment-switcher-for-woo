@@ -8,6 +8,7 @@
 /**
  * Sample test case.
  */
+/** @noinspection PhpUndefinedClassInspection */
 class SampleTest extends WP_UnitTestCase {
 
 	/**
